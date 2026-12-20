@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Armonia Land Life | Der Ort Ihrer Träume existiert wirklich!</title>
+<meta name="claude:search" content="Site pentru Armonia Land Life, agenție care oferă terenuri la munte în zona Vatra Dornei, județul Suceava: intravilan, extravilan în localitate și extravilan cu acces 4x4. Prezintă tipurile de terenuri, compensațiile pe metru pătrat și datele de contact. Fundal galben, text albastru, butoane roșii.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--ink:#0033ff;--paper:#ffee00;--card:#fff8a6;--muted:#1f45d6;--red:#e60026;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 Georgia,"Times New Roman",serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:14px;flex-wrap:wrap}
+.logo{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;text-decoration:none}
+.logo span{color:var(--red)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-size:.95rem}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hero{padding:40px 0 0}
+.hero h1{font-size:clamp(2.2rem,6.5vw,4rem);max-width:14ch}
+.hero p{max-width:40ch;margin:18px 0 26px;font-size:1.15rem}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:600;padding:12px 22px;border-radius:6px;text-decoration:none;margin:0 10px 10px 0}
+.btn:hover{background:#ff1f45;text-decoration:none}
+.btn:focus-visible{outline-color:var(--ink)}
+.mt{display:block;width:100%;height:auto;margin-top:30px}
+section{padding:60px 0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:14px}
+.q p{font-family:Georgia,serif;font-size:1.25rem;max-width:34em;margin:0 0 14px}
+.lead{font-weight:600;max-width:40em;margin-top:26px}
+.alt{background:var(--card);border-block:2px solid var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:22px}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:20px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{margin:0 0 14px;font-size:1rem}
+.price{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;color:var(--red);border-top:2px solid var(--ink);padding-top:12px}
+.price small{display:block;font:500 .85rem Georgia,"Times New Roman",serif;color:var(--muted)}
+.zone{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+.zone li{border:2px solid var(--ink);border-radius:999px;padding:6px 16px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;list-style:none;padding:0;margin:20px 0 0}
+.vals li{border-top:4px solid var(--red);padding-top:12px}
+.motto{font-family:Georgia,serif;font-size:clamp(1.4rem,4vw,2rem);font-weight:700;margin:32px 0 0}
+footer{background:var(--ink);color:var(--paper);padding:30px 0;text-align:center}
+footer b{font-family:Georgia,serif;font-size:1.1rem;display:block;margin-bottom:4px}
+ul.pts{padding-left:1.2em;margin:12px 0;max-width:46em}ul.pts li{margin-bottom:8px}
+fieldset{border:2px solid var(--ink);border-radius:8px;margin:0 0 16px;padding:12px 18px;background:var(--card)}
+legend{font-weight:700;padding:0 8px}
+fieldset label{display:flex;gap:10px;align-items:flex-start;padding:4px 0;cursor:pointer}
+input[type=checkbox]{accent-color:var(--red);width:20px;height:20px;flex:none;margin-top:4px}
+textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:10px}
+#err{border:2px solid var(--red);border-radius:6px;padding:10px 14px;font-weight:600;margin:14px 0}
+#err:empty{display:none}
+.lands{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:20px}
+.lc{all:unset;box-sizing:border-box;cursor:pointer;display:block;background:var(--paper);border:2px solid var(--ink);border-radius:8px;overflow:hidden;font-family:Georgia,"Times New Roman",serif}
+.lc:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.lc .th{height:170px;background:var(--ink);display:flex;align-items:center;justify-content:center;color:var(--paper);text-align:center;padding:0;overflow:hidden}
+.lc img,#dm img{width:100%;height:100%;object-fit:cover;display:block}
+.lc .tx{padding:14px 16px}.lc b{display:block;font-size:1.1rem;margin-bottom:4px}.lc span{font-size:.95rem}
+#dlg{border:3px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);width:min(920px,94vw);max-height:92vh;padding:16px;font-family:Georgia,"Times New Roman",serif}
+#dlg::backdrop{background:rgba(0,51,255,.6)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.dm{height:min(55vh,520px);background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;border-radius:6px}
+#dm img{object-fit:contain}
+.dn{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0}
+#dlg button{font:inherit;cursor:pointer;border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:6px;padding:7px 14px}
+#dlg .btn{background:var(--red);color:#fff;border-color:var(--red);margin:0}
+.da{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+#dlg #ds{background:var(--red);color:#fff;border-color:var(--red);font-weight:600}
+.da input{accent-color:var(--red);vertical-align:middle}
+[hidden]{display:none!important}
+button.btn{border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.alt:hover{background:var(--card)}
+.spin{animation:sp 50s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes sp{to{transform:rotate(360deg)}}
+.fl{stroke-dasharray:14 20;animation:fw 3s linear infinite}
+@keyframes fw{to{stroke-dashoffset:-34}}
+@media (prefers-reduced-motion:reduce){.mt *{animation:none!important}}
+.ph{position:relative;margin-top:30px;overflow:hidden}
+.ph img{display:block;width:100%;height:auto}
+.ph b{position:absolute;left:0;right:0;bottom:16px;z-index:2;text-align:center;color:#ffee00;font:700 clamp(2rem,9vw,5rem)/1 Georgia,"Times New Roman",serif;letter-spacing:.14em}
+.lg{display:flex;gap:6px}
+.lg button{font:inherit;font-size:.85rem;padding:4px 10px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:6px;cursor:pointer}
+.lg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.filters button{font:inherit;cursor:pointer;padding:8px 16px;border:2px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.fm label{display:block;font-weight:700;margin:12px 0 4px}
+.fm input,.fm select,.fm textarea{width:100%;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:9px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media(max-width:700px){.g2{grid-template-columns:1fr}}
+.ph b span{text-shadow:0 1px 3px rgba(0,25,140,.55),0 0 10px rgba(0,25,140,.35)}
+.ph .a1{color:#ff2d3f}
+.ph .a2{color:#fff200}
+.ph .a3{color:#3d8bff}
+label.cb{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-weight:400;cursor:pointer}
+label.cb input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--red)}
+label.cb a{font-weight:600}
+#polbody p{margin:0 0 12px}
+</style>
+<link rel="canonical" href="https://armonia.llc/de/"><link rel="alternate" hreflang="ro" href="https://armonia.llc/"><link rel="alternate" hreflang="en" href="https://armonia.llc/en/"><link rel="alternate" hreflang="de" href="https://armonia.llc/de/"><link rel="alternate" hreflang="fr" href="https://armonia.llc/fr/"><link rel="alternate" hreflang="es" href="https://armonia.llc/es/"><link rel="alternate" hreflang="ru" href="https://armonia.llc/ru/"><link rel="alternate" hreflang="zh" href="https://armonia.llc/zh/"><link rel="alternate" hreflang="x-default" href="https://armonia.llc/"></head>
+<body>
+<header>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#top">Armonia <span>Land Life</span></a>
+    <ul><li><a href="#locuri" data-i="n1">Orte</a></li><li><a href="#compensatii" data-i="n2">Ausgleich</a></li><li><a href="#galerie" data-i="n3">Galerie</a></li><li><a href="#chestionar" data-i="n4">Fragebogen</a></li><li><a href="#contact" data-i="n5">Kontakt</a></li></ul>
+    <div class="lg"><a href="../">RO</a> <a href="../en/">EN</a> <a href="../de/" aria-current="page">DE</a> <a href="../fr/">FR</a> <a href="../es/">ES</a> <a href="../ru/">RU</a> <a href="../zh/">ZH</a></div>
+  </nav>
+  <div class="hero" id="top">
+    <h1 data-i="h1">Der Ort Ihrer Träume existiert wirklich!</h1>
+    <p style="margin-bottom:12px" data-i="sub">Armonia Land Life, der Ort, an dem Sie zu sich finden.</p>
+    <p style="margin-top:0" data-i="wel"><b>Willkommen an dem Ort, an dem harmonische Träume und Wünsche wahr werden!</b></p>
+    <a class="btn" href="https://wa.me/40765521983" data-i="wro">WhatsApp · Rumänien</a><a class="btn" href="https://wa.me/41798071788" data-i="wch">WhatsApp · Schweiz</a><a class="btn" href="https://wa.me/447888868706" data-i="wuk">WhatsApp · Vereinigtes Königreich</a><a class="btn" href="#locuri" data-i="b2">Orte ansehen</a><button class="btn alt" id="bb" type="button" hidden>Ascultă păsările</button>
+    <div class="ph"><img src="../poze/fundal.jpg" alt="Unser Gebiet: Vatra Dornei"><b><span class="a1">AR</span><span class="a2">MON</span><span class="a3">IA</span></b></div>
+  </div>
+</div>
+</header>
+
+<main>
+<section class="alt" id="despre">
+  <div class="wrap">
+    <h2 data-i="ih">Sorgfältig ausgewählte Immobilien in Vatra Dornei, in Rumänien und an internationalen Zielen</h2>
+    <p data-i="i1">Orte für Sie und Ihre Liebsten, in märchenhaften Berggegenden, die sich weiterentwickeln, ohne ihre natürliche Schönheit zu verlieren — in Vatra Dornei und Umgebung.</p>
+    <p data-i="i2">Wir finden für Sie Grundstücke, Häuser oder Wohnungen in den Kreisen Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț und Harghita, in Städten, Urlaubsorten oder ländlichen Gebieten.</p>
+    <p data-i="i3">Mit Hilfe unserer Partner finden wir für Sie Grundstücke, Häuser oder Wohnungen in Griechenland, Italien, Spanien, Österreich, der Schweiz, dem Vereinigten Königreich, Deutschland, den baltischen Staaten, Serbien, Montenegro, Nordmazedonien, Bosnien und Herzegowina, Albanien und Zypern, in Urlaubs- oder Wohnlagen, und unterstützen Sie beim Kauf und später bei der Vermietung.</p>
+    <p data-i="i4">Für Investoren stellen wir außerdem den Kontakt zu unseren Partnern in Dubai her, um Investitionsmöglichkeiten in Dubai oder den arabischen Ländern zu besprechen.</p>
+  </div>
+</section>
+
+<section class="q">
+  <div class="wrap">
+    <p data-i="q1">Haben Sie sich einen Ort gewünscht, an dem die Zeit nicht rennt und der lauteste Klang das Zwitschern der Vögel ist?</p>
+    <p data-i="q2">Ein Ort, an dem die reine Luft Ihre Lungen füllt und Ihre Augen vor lauter Schönheit nicht wissen, wohin sie schauen sollen, in jeder Jahreszeit?</p>
+    <p data-i="q3">Ein Ort nur für Sie, an dem Sie Körper und Seele aufladen und dem Alltagstrubel entfliehen können?</p>
+    <p class="lead" data-i="lead">Dann haben Sie, glaube ich, gefunden, was Sie suchten: Orte für Sie und Ihre Liebsten, in einer märchenhaften Berggegend, die sich weiterentwickelt, ohne ihre natürliche Schönheit zu verlieren.</p>
+  </div>
+</section>
+
+<section id="locuri" class="alt">
+  <div class="wrap">
+    <h2 data-i="lh">Orte, die auf Sie warten</h2>
+    <p data-i="lp">Diese Orte liegen in der Berggegend um Vatra Dornei, Kreis Suceava: in der Stadt Vatra Dornei und den Nachbargemeinden.</p>
+    <div class="cards" id="compensatii">
+      <div class="card"><h3 data-i="k1h">Bauland innerhalb der Ortschaft (Intravilan)</h3><p data-i="k1p">Mit Versorgungsanschlüssen in der Nähe. Für Bauvorhaben und Tourismusinvestitionen, Projekte mit nicht rückzahlbaren Fördermitteln usw.</p><div class="price" data-i="k1v">4 – 20 €/m²<small>Ausgleich</small></div></div>
+      <div class="card"><h3 data-i="k2h">Extravilan, innerhalb der Ortschaft</h3><p data-i="k2p">Mit Versorgungsanschlüssen in der Nähe. Möglich sind ein eigener Hof, Farmen und andere landwirtschaftliche oder industrielle Investitionen, mit nicht rückzahlbaren Fördermitteln.</p><div class="price" data-i="k2v">3 – 7 €/m²<small>Ausgleich</small></div></div>
+      <div class="card"><h3 data-i="k3h">Extravilan, außerhalb der Ortschaft</h3><p data-i="k3p">Weiden, Heuwiesen oder Flächen mit Waldbewuchs, ohne Versorgungsanschlüsse in der Nähe, mögliche Wasserquelle, Zufahrt mit 4x4. Möglich sind Hütten, Berghütten, landwirtschaftliche Nebengebäude usw. mit Eigenmitteln, oder Projekte zur Aufforstung, Forstplantagen, Trüffelanbau, Abenteuerparks usw.</p><div class="price" data-i="k3v">0,5 – 2 €/m²<small>Ausgleich</small></div></div>
+    </div>
+    <p style="margin-top:24px" data-i="cp">Sie können die Übertragung dieser märchenhaften Orte an Sie wie oben angegeben ausgleichen. Der Ausgleich richtet sich nach Lage, Fläche, Zufahrtsweg und Versorgungsanschlüssen.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-i="s1h">Berggrundstücke in Vatra Dornei und den umliegenden Gemeinden</h2>
+    <p data-i="s1p">Grundstücke in einer schönen Berggegend, geeignet für Hütten, Tourismusinvestitionen oder wertbeständige Investitionen.</p>
+    <ul class="pts">
+      <li data-i="s1a">Gut geeignet für einen Ferienkomplex, ein Erholungscamp oder als Investition.</li>
+      <li data-i="s1b">Klöster in der Nähe, Orte mit Panorama und schöner Aussicht.</li>
+      <li data-i="s1c">Skipisten im Winter und viele Bergwanderwege im Sommer.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2 data-i="s2h">Preise und Bedingungen</h2>
+    <ul class="pts">
+      <li data-i="s2a">Günstiger, leicht verhandelbarer Preis beim Kauf größerer Flächen im Ganzen.</li>
+      <li data-i="s2b">Bei Parzellierung steigt der Preis, abhängig von der Parzellengröße und der Verkleinerung der Gesamtfläche durch die Zufahrtswege.</li>
+      <li data-i="s2c">Öffentlicher oder privater Weg bis zu den Grundstücken.</li>
+      <li data-i="s2d">Preise ab 1 €/m² im Außenbereich bei großen Flächen und 3 €/m² im Innenbereich bei nicht parzellierbaren Flächen.</li>
+      <li data-i="s2e">Mindestparzelle im Innenbereich: 1.200 m².</li>
+      <li data-i="s2f">Hypothekarkredit wird akzeptiert.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 data-i="s3h">Gelände für Airsoft, Paintball und Outdoor-Aktivitäten</h2>
+    <p style="max-width:44em" data-i="s3p">Wir verkaufen oder vermieten Waldgrundstücke oder Gelände mit zerklüftetem oder abwechslungsreichem Relief an abgelegenen Orten im Raum Vatra Dornei, für Airsoft, Paintball, Camps und Spiele für Erwachsene, aber auch für verantwortungsbewusste Jugendliche, für Survival- und Selbstüberwindungsaktivitäten oder einfach zum geselligen Beisammensein.</p>
+    <ul class="pts">
+      <li data-i="s3a">Flächen von über 1 Hektar aus den oben beschriebenen, je nach Vorlieben und Trainingsniveau.</li>
+      <li data-i="s3b">Wir bieten Unterstützung und Logistik vor Ort.</li>
+      <li data-i="s3c">Die Grundstücke eignen sich für Abenteuerparks, Erholungscamps in den Bergen und thematische Aktivitäten!</li>
+    </ul>
+  </div>
+</section>
+
+<section id="galerie" class="alt">
+  <div class="wrap">
+    <h2 data-i="gh">Unsere Immobilien</h2>
+    <p style="max-width:44em" data-i="gp">Tippen Sie auf eine Immobilie, um ihre Fotos zu sehen. Die Bilder hier sind nur ein kleiner Eindruck von der Schönheit jener Orte, die Sie suchen und die auf Sie warten.</p>
+    <div class="filters" id="fc" role="group"><button type="button" data-c="terenuri" data-i="c1">Grundstücke</button><button type="button" data-c="case" data-i="c2">Häuser</button><button type="button" data-c="apartamente" data-i="c3">Wohnungen</button></div>
+    <div class="filters" id="fo" role="group"><button type="button" data-o="toate" data-i="o0">Alle</button><button type="button" data-o="vanzare" data-i="o1">Verkauf</button><button type="button" data-o="inchiriere" data-i="o2">Vermietung</button><button type="button" data-o="concesiune" data-i="o3">Langfristige Konzession</button></div>
+    <div class="lands" id="lands"></div>
+  </div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="dh"><h3 id="dt"></h3><button class="btn" id="dx" type="button" data-i="close">Schließen</button></div>
+  <div class="da" id="da"><button id="ds" type="button">Oprește muzica</button><label><span data-i="vol">Lautstärke</span> <input type="range" id="dv" min="0" max="100" value="60"></label><span id="dstat" role="status"></span></div>
+  <div class="dm" id="dm"></div>
+  <div class="dn"><button id="dp" type="button" data-i="back">‹ Zurück</button><span id="dc"></span><button id="dnx" type="button" data-i="next">Weiter ›</button></div>
+  <p id="dd" style="margin:8px 0 14px"></p>
+</dialog>
+
+<section>
+  <div class="wrap">
+    <h2 data-i="vh">Hier sind Ihr Leben und Ihre Familie im Einklang</h2>
+    <p data-i="vp">Bei Armonia Land Life ist der Ort, an dem Harmonie, Freude und Gesundheit zusammenleben.</p>
+    <ul class="vals">
+      <li data-i="v1">Wir suchen die harmonischsten Grundstücke für Ihren Traum.</li>
+      <li data-i="v2">Wir sorgen dafür, dass alles harmonisch ist, wie es sein soll.</li>
+      <li data-i="v3">Wir bringen den Preiswunsch des Verkäufers mit dem Angebot des Käufers in Einklang.</li>
+      <li data-i="v4">Wir bringen Harmonie in Transaktionen!</li>
+    </ul>
+    <p class="motto" data-i="mo">Harmonie, Glaube, Gesundheit, Leben!</p>
+  </div>
+</section>
+
+<section><div class="wrap"><h2>Unser Gebiet</h2><p>Vatra Dornei und die umliegenden Gemeinden im Kreis Suceava. Über Partner suchen wir auch in anderen Kreisen und im Ausland.</p><ul class="zone"><li><a href="../de/terenuri/vatra-dornei/">Grundstücke zum Verkauf in Vatra Dornei</a></li><li><a href="../de/terenuri/panaci/">Grundstücke zum Verkauf in Panaci</a></li><li><a href="../de/terenuri/glodu/">Grundstücke zum Verkauf in Glodu</a></li><li><a href="../de/terenuri/neagra-sarului/">Grundstücke zum Verkauf in Neagra Șarului</a></li></ul><h2 style="margin-top:40px">So kaufen Sie</h2><ol><li>Sagen Sie uns, was Sie suchen: Fragebogen oder WhatsApp.</li><li>Wir schlagen Grundstücke vor und vereinbaren eine Besichtigung.</li><li>Wir prüfen die Unterlagen: Grundbuchauszug, Kataster, Steuer- und Bebauungsbescheinigung.</li><li>Wir vereinbaren den Preis; bei Bedarf unterzeichnen Sie einen Vorvertrag beim Notar.</li><li>Bei Agrarland außerhalb der Ortslage läuft zuerst das Vorkaufsverfahren (Gesetz 17/2014) über das Rathaus. Für Wald gelten eigene Regeln.</li><li>Der Kaufvertrag wird beim Notar unterzeichnet und ins Grundbuch eingetragen.</li></ol><h2>Alle Grundstücke einzeln</h2><ul><li><a href="../de/teren/intravilan-14-000-mp-glodu-comuna-panaci/">Bauland, 14.000 m², Glodu, Gemeinde Panaci</a></li><li><a href="../de/teren/intravilan-1-300-mp-neagra-sarului-saru-dornei/">Bauland, 1.300 m², Neagra Șarului, Șaru Dornei</a></li><li><a href="../de/teren/intravilan-1-300-mp-panaci-la-drum-judetean/">Bauland, 1.300 m², Panaci, an der Kreisstraße</a></li><li><a href="../de/teren/extravilan-cu-vegetatie-forestiera-peste-1-hectar/">Waldgrundstück außerhalb der Ortschaft, über 1 Hektar</a></li></ul></div></section><section id="chestionar" class="alt">
+  <div class="wrap">
+    <h2 data-i="qh">Fragebogen Grundstücke</h2>
+    <p style="max-width:44em" data-i="qp1">Aus Erfahrung bitten wir Sie, um weder Ihre noch unsere Zeit zu verschwenden, einen Fragebogen zu beantworten. Nach Ihrer Antwort melden wir uns konkret, falls wir etwas Passendes haben, mit Verkaufsbedingungen und den nötigen Details, einschließlich Fotos und Lage. Für Entschlossene vereinbaren wir anschließend eine Besichtigung.</p>
+    <p style="max-width:44em" data-i="qp2">Sie können mehrere Varianten wählen, aber mindestens eine pro Frage, sonst können wir Ihre Antwort nicht entgegennehmen. Der Fragebogen deckt nicht alle möglichen Situationen ab, bildet aber nach dem Ausfüllen einen Rahmen für das Gespräch.</p>
+    <form id="qf" style="margin-top:20px"><div id="qs"></div>
+      <label for="det" style="font-weight:700;display:block;margin-bottom:6px" data-i="qd">Weitere Details oder Fragen</label>
+      <textarea id="det" rows="4"></textarea>
+      <div id="err" role="alert"></div>
+      <p style="margin-top:16px"><a class="btn" id="sw" data-i="fw" href="#chestionar" target="_blank" rel="noopener">Per WhatsApp senden</a><a class="btn" id="se" data-i="fe" href="#chestionar" target="_blank" rel="noopener">Per E-Mail senden</a></p>
+    </form>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap">
+    <h2 data-i="ch">Der erste Schritt zu Ruhe und Schönheit</h2>
+    <p data-i="cp1">Um den ersten Schritt zur Erfüllung Ihres Wunsches nach Stabilität, Ruhe und Schönheit zu tun, schreiben Sie uns auf WhatsApp unter folgenden Nummern: Rumänien +40 765 521 983, Schweiz +41 79 807 17 88, Vereinigtes Königreich +44 7888 868706.</p>
+    <p><a class="btn" href="https://wa.me/40765521983" data-i="wro">WhatsApp · Rumänien</a><a class="btn" href="https://wa.me/41798071788" data-i="wch">WhatsApp · Schweiz</a><a class="btn" href="https://wa.me/447888868706" data-i="wuk">WhatsApp · Vereinigtes Königreich</a><a class="btn" href="mailto:acasa@armonia.llc">acasa@armonia.llc</a></p>
+    <p data-i="cth">Vielen Dank im Voraus für Ihr Verständnis und die gute Zusammenarbeit!</p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Armonia Land Life</b><span data-i="fs1">Der Ort, an dem Sie zu sich finden, der Ort, an dem Sie zur Ruhe kommen.</span><br><small>© 2026 Armonia Land Life</small></div></footer>
+<script src="../limbi.js"></script>
+<script src="../limbi-es.js"></script>
+<script src="../limbi-ru.js"></script>
+<script src="../limbi-zh.js"></script>
+<script>
+var Q=[
+["Ce fel de teren vă doriți?",["intravilan construibil","extravilan pășune, se pot construi anexe agricole","extravilan cu vegetație forestieră, se pot construi adăposturi temporare și facilități pentru agrement și vânătoare"]],
+["Cum vreți să arate terenul?",["înclinat","plan","ambele sau nu contează"]],
+["Ce utilități trebuie să aibă terenul?",["cu energie și sursă de apă pe teren sau în apropiere","fără energie, dar cu sursă de apă în apropiere","fără energie și sursă de apă"]],
+["Ce fel de acces la drum vreți să aveți la teren?",["acces direct la drum practicabil cu autoturism obișnuit","acces direct la drum practicabil cu 4x4 sau tractor","acces pe drum cadastrat de pământ, practicabil doar când este uscat"]],
+["Ce suprafață de teren vreți să cumpărați?",["minim 1200 mp intravilan sau minim 2500 mp extravilan","1200–3500 mp intravilan sau 2500–10000 mp extravilan","suprafețe mai mari în intravilan și extravilan"]],
+["Ce buget doriți să alocați acestui proiect?",["5.000–10.000 Euro","10.000–30.000 Euro","30.000–1.500.000 Euro"]],
+["Scopul achiziției terenului",["construcții cu fonduri proprii","construcții cu fonduri europene sau guvernamentale","alte scopuri"]],
+["Cum vreți să achiziționați terenul?",["direct de la proprietar, și voi face singur toate demersurile necesare","direct de la proprietar, dar agenția va face toate demersurile necesare","prin agenție, care va face toate demersurile necesare"]],
+["Construcții aflate pe teren",["construcții utilizabile, ce pot fi folosite","construcții vechi, ce nu pot fi folosite","liber, fără construcții"]]
+];
+var L="abc";
+function renderQ(){
+  var lg=(typeof LG==="undefined")?"ro":LG,X=(lg!=="ro"&&window.QT&&QT[lg])||null,old={};
+  document.querySelectorAll("#qs input:checked").forEach(function(x){old[x.name+x.value]=1});
+  document.getElementById("qs").innerHTML=Q.map(function(q,i){var t=X?X[i]:q;
+    return '<fieldset><legend>'+(i+1)+'. '+t[0]+'</legend>'+t[1].map(function(o,j){return '<label><input type="checkbox" name="q'+i+'" value="'+L[j]+'"><span>'+L[j]+'. '+o+'</span></label>'}).join('')+'</fieldset>';
+  }).join('');
+  document.querySelectorAll("#qs input").forEach(function(x){if(old[x.name+x.value])x.checked=true});
+}
+renderQ();
+function qbuild(){
+  var parts=[],miss=[];
+  Q.forEach(function(q,i){
+    var v=[].map.call(document.querySelectorAll('input[name=q'+i+']:checked'),function(x){return x.value});
+    if(!v.length)miss.push(i+1);else parts.push((i+1)+"-"+v.join(", "));
+  });
+  var e=document.getElementById("err");
+  if(miss.length){e.textContent=(typeof T==="function"?T("qerr"):"Alege minim o variantă la întrebarea: ")+miss.join(", ")+".";e.scrollIntoView({block:"center"});return null}
+  e.textContent="";
+  var d=document.getElementById("det").value.trim();
+  return "Chestionar terenuri: "+parts.join("; ")+(d?"\nDetalii: "+d:"");
+}
+document.getElementById("sw").addEventListener("click",function(ev){
+  var t=qbuild();if(!t){ev.preventDefault();return}
+  this.href="https://wa.me/447888868706?text="+encodeURIComponent(t);
+});
+document.getElementById("se").addEventListener("click",function(ev){
+  var t=qbuild();if(!t){ev.preventDefault();return}
+  this.href="mailto:acasa@armonia.llc?subject="+encodeURIComponent("Chestionar terenuri")+"&body="+encodeURIComponent(t);
+});
+</script>
+<script src="../terenuri.js"></script><script>TERENURI.forEach(function(t){(t.poze||[]).forEach(function(p){p.fisier="../"+p.fisier});if(t.muzica)t.muzica="../"+t.muzica})</script>
+<script>
+var LG="ro",CAT="terenuri",OPT="toate",LANDS=[];
+var I18N={ro:{stop:"Oprește muzica",play:"Pornește muzica",birds:"Ascultă păsările",birdsoff:"Oprește păsările",emp:"În această categorie vor apărea curând oferte. Scrie-ne și îți găsim ce cauți.",nopic:"Pozele vor apărea aici",nopic2:"Pozele vor apărea în curând.",req:"Completează numele și un contact (telefon sau email).",qerr:"Alege minim o variantă la întrebarea: "},en:{},fr:{},de:{}};
+var S={n1:["Places","Lieux","Orte"],n2:["Compensation","Compensations","Ausgleich"],n3:["Gallery","Galerie","Galerie"],n4:["Questionnaire","Questionnaire","Fragebogen"],n5:["Contact","Contact","Kontakt"],n6:["List your property","Inscrire un bien","Immobilie anmelden"],
+h1:["The place you dreamed of really exists!","L’endroit dont vous rêvez existe vraiment !","Der Ort Ihrer Träume existiert wirklich!"],
+sub:["Armonia Land Life, the place where you find yourself.","Armonia Land Life, l’endroit où vous vous retrouvez.","Armonia Land Life, der Ort, an dem Sie zu sich finden."],
+wel:["<b>Welcome to the place where harmonious dreams and wishes come true!</b>","<b>Bienvenue là où les rêves et les désirs harmonieux se réalisent !</b>","<b>Willkommen an dem Ort, an dem harmonische Träume und Wünsche wahr werden!</b>"],
+b1:["Write to us on WhatsApp","Écrivez-nous sur WhatsApp","Schreiben Sie uns auf WhatsApp"],b2:["See the places","Voir les lieux","Orte ansehen"],
+ih:["Carefully selected properties in Vatra Dornei, across Romania and in international destinations","Des biens choisis avec soin à Vatra Dornei, en Roumanie et à l’international","Sorgfältig ausgewählte Immobilien in Vatra Dornei, in Rumänien und an internationalen Zielen"],
+i1:["Places for you and your loved ones, in fairy-tale mountain areas that keep developing without losing their natural beauty — in Vatra Dornei and the surrounding areas.","Des lieux pour vous et vos proches, dans des régions de montagne de conte de fées, en plein développement mais sans que leur beauté naturelle soit altérée — à Vatra Dornei et dans les environs.","Orte für Sie und Ihre Liebsten, in märchenhaften Berggegenden, die sich weiterentwickeln, ohne ihre natürliche Schönheit zu verlieren — in Vatra Dornei und Umgebung."],
+i2:["We can find land, houses or apartments for you in the counties of Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț and Harghita, in cities, holiday destinations or rural areas.","Nous pouvons trouver pour vous des terrains, maisons ou appartements dans les départements de Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț et Harghita, en ville, dans des destinations de vacances ou en zone rurale.","Wir finden für Sie Grundstücke, Häuser oder Wohnungen in den Kreisen Iași, Suceava, Botoșani, Bistrița, Maramureș, Neamț und Harghita, in Städten, Urlaubsorten oder ländlichen Gebieten."],
+i3:["With the help of our partners, we can find land, houses or apartments for you in Greece, Italy, Spain, Austria, Switzerland, the United Kingdom, Germany, the Baltic States, Serbia, Montenegro, North Macedonia, Bosnia and Herzegovina, Albania and Cyprus, in holiday or residential destinations, and we offer assistance and support for the purchase and later for renting out.","Avec l’aide de nos partenaires, nous pouvons trouver pour vous des terrains, maisons ou appartements en Grèce, Italie, Espagne, Autriche, Suisse, Royaume-Uni, Allemagne, dans les pays baltes, en Serbie, au Monténégro, en Macédoine du Nord, en Bosnie-Herzégovine, en Albanie et à Chypre, dans des destinations de vacances ou résidentielles, et nous vous offrons assistance et soutien pour l’achat, puis pour la location.","Mit Hilfe unserer Partner finden wir für Sie Grundstücke, Häuser oder Wohnungen in Griechenland, Italien, Spanien, Österreich, der Schweiz, dem Vereinigten Königreich, Deutschland, den baltischen Staaten, Serbien, Montenegro, Nordmazedonien, Bosnien und Herzegowina, Albanien und Zypern, in Urlaubs- oder Wohnlagen, und unterstützen Sie beim Kauf und später bei der Vermietung."],
+i4:["For investors, we can also put you in touch with our partners in Dubai to discuss investment opportunities in Dubai or the Arab countries.","Pour les investisseurs, nous pouvons également vous mettre en relation avec nos partenaires à Dubaï afin d’échanger sur les opportunités d’investissement à Dubaï ou dans les pays arabes.","Für Investoren stellen wir außerdem den Kontakt zu unseren Partnern in Dubai her, um Investitionsmöglichkeiten in Dubai oder den arabischen Ländern zu besprechen."],
+gh:["Our properties","Nos biens","Unsere Immobilien"],
+gp:["Tap a property to see its photos. The images here are only a glimpse of the beauty of those places that you are looking for and that await you.","Appuyez sur un bien pour voir ses photos. Les images présentées ici ne sont qu’un aperçu de la beauté de ces lieux que vous cherchez et qui vous attendent.","Tippen Sie auf eine Immobilie, um ihre Fotos zu sehen. Die Bilder hier sind nur ein kleiner Eindruck von der Schönheit jener Orte, die Sie suchen und die auf Sie warten."],
+c1:["Land","Terrains","Grundstücke"],c2:["Houses","Maisons","Häuser"],c3:["Apartments","Appartements","Wohnungen"],
+o0:["All","Toutes","Alle"],o1:["Sale","Vente","Verkauf"],o2:["Rental","Location","Vermietung"],o3:["Long-term concession","Concession de longue durée","Langfristige Konzession"],
+emp:["Offers will appear in this category soon. Write to us and we will find what you are looking for.","Des offres seront bientôt disponibles dans cette catégorie. Écrivez-nous et nous trouverons ce que vous cherchez.","In dieser Kategorie erscheinen bald Angebote. Schreiben Sie uns, wir finden, was Sie suchen."],
+nopic:["Photos coming soon","Photos à venir","Fotos folgen"],nopic2:["Photos coming soon.","Photos à venir.","Fotos folgen in Kürze."],
+stop:["Stop music","Arrêter la musique","Musik aus"],play:["Play music","Lancer la musique","Musik an"],birds:["Listen to the birds","Écouter les oiseaux","Vogelgezwitscher hören"],birdsoff:["Stop the birds","Arrêter les oiseaux","Vögel ausschalten"],
+close:["Close","Fermer","Schließen"],back:["‹ Back","‹ Précédent","‹ Zurück"],next:["Next ›","Suivant ›","Weiter ›"],vol:["Volume","Volume","Lautstärke"],
+fh:["List your property","Inscrire votre bien","Immobilie anmelden"],
+fp:["Do you have a property to sell, rent out or grant on a long-term concession? Fill in the form and we will contact you.","Vous avez un bien à vendre, à louer ou à concéder à long terme ? Remplissez le formulaire et nous vous contacterons.","Haben Sie eine Immobilie zu verkaufen, zu vermieten oder langfristig zu vergeben? Füllen Sie das Formular aus, wir melden uns bei Ihnen."],
+fn:["Name","Nom","Name"],fc2:["Phone or email","Téléphone ou e-mail","Telefon oder E-Mail"],ft:["Property type","Type de bien","Art der Immobilie"],fo2:["Option","Option","Option"],fl:["Location","Localité","Ort"],fs:["Area (sq m)","Surface (m²)","Fläche (m²)"],fpz:["Desired price","Prix souhaité","Wunschpreis"],fd:["Details","Détails","Details"],
+t1:["Land","Terrain","Grundstück"],t2:["House","Maison","Haus"],t3:["Apartment","Appartement","Wohnung"],fw:["Send via WhatsApp","Envoyer par WhatsApp","Per WhatsApp senden"],fe:["Send by email","Envoyer par e-mail","Per E-Mail senden"],
+req:["Please enter your name and a contact (phone or email).","Veuillez indiquer votre nom et un contact (téléphone ou e-mail).","Bitte geben Sie Ihren Namen und einen Kontakt (Telefon oder E-Mail) an."]};
+for(var k in (window.TXT2||{}))S[k]=TXT2[k];
+["en","fr","de"].forEach(function(l,j){for(var k in S)I18N[l][k]=S[k][j]});
+for(var l in (window.PACK||{})){I18N[l]=PACK[l].ui;if(window.QT)QT[l]=PACK[l].qt}
+function T(k){return (I18N[LG]&&I18N[LG][k])||I18N.ro[k]||""}
+function tr(v){return (v&&typeof v==="object")?(v[LG]||v.ro||""):(v||"")}
+function build(){LANDS=(window.TERENURI||[]).map(function(x){return {t:tr(x.titlu),d:tr(x.descriere),cat:x.categorie||"terenuri",opt:x.optiune||"vanzare",music:x.muzica||"",photos:(x.poze||[]).map(function(p){return {src:p.fisier,cap:tr(p.legenda)}})}})}
+var dlg=document.getElementById("dlg"),dm=document.getElementById("dm"),cur=null,ix=0,on=true,vol=.6,fd=null,src="";
+var A=new Audio();A.loop=true;A.volume=0;A.preload="auto";
+A.addEventListener("error",function(){var e=document.getElementById("dstat");if(e&&src)e.textContent="Fișierul audio nu a fost găsit pe site ("+src+")."});
+A.addEventListener("playing",function(){var e=document.getElementById("dstat");if(e)e.textContent=""});
+function ph(m){return '<span>'+m+'</span>'}
+function renderLands(){
+  var h=LANDS.map(function(l,i){
+    if(l.cat!==CAT||(OPT!=="toate"&&l.opt!==OPT))return "";
+    var p=l.photos[0];
+    return '<button class="lc" type="button" data-i="'+i+'"><div class="th">'+(p?'<img loading="lazy" src="'+p.src+'" alt="'+(p.cap||l.t)+'">':ph(T("nopic")))+'</div><div class="tx"><b>'+l.t+'</b><span>'+l.d+'</span></div></button>';
+  }).join("");
+  document.getElementById("lands").innerHTML=h||"<p>"+T("emp")+"</p>";
+  document.querySelectorAll("#fc button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.c===CAT)});
+  document.querySelectorAll("#fo button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.o===OPT)});
+}
+function fadeTo(v,done){clearInterval(fd);fd=setInterval(function(){var d=v-A.volume;if(Math.abs(d)<=.04){A.volume=v;clearInterval(fd);if(done)done()}else A.volume=Math.max(0,Math.min(1,A.volume+(d>0?.04:-.04)))},80)}
+function show(){
+  var p=cur.photos[ix],n=cur.photos.length;
+  dm.innerHTML=p?'<img src="'+p.src+'" alt="'+(p.cap||cur.t)+'">':ph(T("nopic2"));
+  document.getElementById("dc").textContent=n?(ix+1)+" / "+n+(p&&p.cap?" – "+p.cap:""):"";
+  document.getElementById("dp").hidden=document.getElementById("dnx").hidden=n<2;
+}
+function openL(i){
+  cur=LANDS[i];ix=0;
+  document.getElementById("dt").textContent=cur.t;document.getElementById("dd").textContent=cur.d;
+  show();
+  var da=document.getElementById("da");da.hidden=!cur.music;document.getElementById("dstat").textContent="";on=true;document.getElementById("ds").textContent=T("stop");
+  dlg.showModal();
+  if(cur.music){
+    if(src!==cur.music){src=cur.music;A.src=src}
+    A.volume=0;
+    var r=A.play();if(r&&r.catch)r.catch(function(){});
+    fadeTo(on?vol:0);
+  }
+}
+document.getElementById("lands").addEventListener("click",function(e){var b=e.target.closest(".lc");if(b)openL(+b.dataset.i)});
+function step(d){var n=cur.photos.length;if(n>1){ix=(ix+d+n)%n;show()}}
+document.getElementById("dp").onclick=function(){step(-1)};
+document.getElementById("dnx").onclick=function(){step(1)};
+document.getElementById("dx").onclick=function(){dlg.close()};
+dlg.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",function(){fadeTo(0,function(){A.pause()})});
+document.getElementById("ds").onclick=function(){on=!on;this.textContent=on?T("stop"):T("play");fadeTo(on?vol:0)};
+document.getElementById("dv").oninput=function(){vol=this.value/100;if(on){clearInterval(fd);A.volume=vol}};
+var B=new Audio("../muzica/pasari.mp3"),bb=document.getElementById("bb"),bon=false;
+B.loop=true;B.volume=.5;B.preload="metadata";
+B.addEventListener("loadedmetadata",function(){bb.hidden=false});
+bb.onclick=function(){bon=!bon;if(bon){var r=B.play();if(r&&r.catch)r.catch(function(){});bb.textContent=T("birdsoff")}else{B.pause();bb.textContent=T("birds")}};
+var _o=openL;openL=function(i){if(bon)B.pause();_o(i)};
+dlg.addEventListener("close",function(){if(bon){var r=B.play();if(r&&r.catch)r.catch(function(){})}});
+document.querySelectorAll("[data-i]").forEach(function(e){e.dataset.ro=e.innerHTML});
+function setLang(l){
+  LG=l;document.documentElement.lang=l;
+  document.querySelectorAll("[data-i]").forEach(function(e){var t=l==="ro"?e.dataset.ro:I18N[l][e.dataset.i];e.innerHTML=(t!==undefined)?t:e.dataset.ro});
+  document.querySelectorAll(".lg button").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.l===l)});
+  build();renderLands();renderQ();
+  bb.textContent=bon?T("birdsoff"):T("birds");
+  document.getElementById("ds").textContent=on?T("stop"):T("play");
+  try{localStorage.setItem("lg",l)}catch(e){}
+}
+document.getElementById("fc").addEventListener("click",function(e){var b=e.target.closest("button");if(b){CAT=b.dataset.c;renderLands()}});
+document.getElementById("fo").addEventListener("click",function(e){var b=e.target.closest("button");if(b){OPT=b.dataset.o;renderLands()}});
+window.addEventListener("load",function(){if(!(window.TERENURI||[]).length)document.getElementById("lands").innerHTML="<p>Lista de terenuri nu s-a putut încărca. Verifică fișierul terenuri.js.</p>"});
+setLang(document.documentElement.lang);
+</script>
+</body>
+</html>
